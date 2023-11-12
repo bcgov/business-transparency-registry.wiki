@@ -4,22 +4,27 @@ BTR uses the following major tech pieces:
 Nuxt v3
   - Vue3
   - Vite
-  - Vitest
   - Layers
-NuxtUI
   - TailwindCSS
-  - Headless-UI
+  - NuxtUI
+    - Headless-UI
+  - Testing
+    - Vitest
+    - Cypress
 
 ## Services
 Database
   - Postgres
+
 Python3
-Flask
-  - SQLAlchemy
-Pytest
+ - Flask
+ - SQLAlchemy
+
+Testing
+ - Pytest
 
 ## CI
-GitHub Actions
-Google Cloud Build
+- GitHub Actions
+- Google Cloud Build
 
 
