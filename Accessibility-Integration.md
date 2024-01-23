@@ -1,4 +1,3 @@
-## Accessibility Integration
 We are using the cypress-axe plugin to help us catch accessibility issues in the UI.
 
 ### Current State
